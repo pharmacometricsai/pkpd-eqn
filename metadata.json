@@ -1,0 +1,5 @@
+{
+  "name": "resource.pmetrics_v7",
+  "description": "An interactive knowledge base for pharmacokinetic terms, concepts, and equations. Features a searchable glossary, interactive calculators for common equations, and an AI assistant powered by Gemini to provide further explanations.",
+  "requestFramePermissions": []
+}

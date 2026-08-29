@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Clinical Pharmacology and Pharmacometrics Resource</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="An interactive knowledge base for clinical pharmacology and pharmacometrics. Features a searchable glossary of PK/PD terms, interactive calculators, and an AI assistant." />
+    <meta name="keywords" content="clinical pharmacology, pharmacometrics, pharmacokinetics, pharmacodynamics, PK/PD, PBPK, QSP, glossary, drug development, modeling, simulation, toolkit" />
+    <meta name="author" content="pharmacometrics.xyz" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://pharmacometrics.ai/assets.favicon/favicon.ico" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://pharmacometrics.xyz/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pharmacometrics.xyz/" />
+    <meta property="og:title" content="Clinical Pharmacology and Pharmacometrics Resource" />
+    <meta property="og:description" content="An interactive knowledge base for clinical pharmacology and pharmacometrics. Features a searchable glossary of PK/PD terms, interactive calculators, and an AI assistant." />
+    <meta property="og:image" content="https://pharmacometrics.ai/assets.favicon/favicon.ico" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:url" content="https://pharmacometrics.xyz/" />
+    <meta property="twitter:title" content="Clinical Pharmacology and Pharmacometrics Resource" />
+    <meta property="twitter:description" content="An interactive knowledge base for clinical pharmacology and pharmacometrics. Features a searchable glossary of PK/PD terms, interactive calculators, and an AI assistant." />
+    <meta property="twitter:image" content="https://pharmacometrics.ai/assets.favicon/favicon.ico" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+    </script>
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+          fontCache: 'global'
+        }
+      };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+    <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-200">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
